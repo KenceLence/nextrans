@@ -1369,6 +1369,22 @@ body:not(.ready) .page-hero h1 .ch {
   100% { box-shadow: 0 0 0 0 rgba(255, 122, 26, 0); }
 }
 
+.site-shot {
+  display: block;
+  max-width: 720px;
+  margin: clamp(40px, 6vw, 70px) auto 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+}
+
+.site-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .split-body p {
   color: var(--muted);
   margin-bottom: 16px;
