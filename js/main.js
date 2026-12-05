@@ -291,6 +291,10 @@
   });
   nav?.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
 
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 960) closeMenu();
+  });
+
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduced) {
     const io = new IntersectionObserver((entries) => {
