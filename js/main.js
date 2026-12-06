@@ -153,7 +153,7 @@
         s.x -= s.v;
         s.t += 0.012;
         const y = s.y + Math.sin(s.t) * 7;
-        const rgb = s.warm ? '255,168,88' : '176,214,255';
+        const rgb = s.warm ? '26,155,241' : '176,214,255';
         const g = ctx.createLinearGradient(s.x, y, s.x + s.len, y);
         g.addColorStop(0, `rgba(${rgb},0)`);
         g.addColorStop(0.55, `rgba(${rgb},${s.a})`);
